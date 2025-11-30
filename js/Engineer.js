@@ -21,3 +21,24 @@ const engineers = [
     new Engineer("Aisha Al-Rashdi", 23, 103, "Backend Engineer", "DEP-03", 1300, "9 hrs")
 ];
 
+// ===============================
+// PRINT ENGINEERS INTO HTML
+// ===============================
+const container = document.getElementById("engineers-container");
+
+engineers.forEach(eng => {
+    const card = document.createElement("div");
+    card.classList.add("engineer-card");
+
+    card.innerHTML = `
+        <h2>${eng.name}</h2>
+        <p><strong>Title:</strong> ${eng.title}</p>
+        <p><strong>Age:</strong> ${eng.age}</p>
+        <p><strong>Department ID:</strong> ${eng.departmentId}</p>
+        <p><strong>Salary:</strong> ${eng.salary} OMR</p>
+        <p><strong>Working Hours:</strong> ${eng.workingHours}</p>
+        <hr>
+    `;
+
+    container.appendChild(card);
+});
