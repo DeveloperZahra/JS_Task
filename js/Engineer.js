@@ -1,6 +1,7 @@
 // ===============================
 // CLASS: Engineer (inherits Human)
 // ===============================
+// 
 class Engineer extends Human {
     constructor(name, age, id, title, departmentId, salary, workingHours) {
         super(name, age, id);
@@ -10,4 +11,5 @@ class Engineer extends Human {
         this.workingHours = workingHours;
     }
 }
+
 
